@@ -1,0 +1,14 @@
+bcrypt 
+passlib
+python-multipart
+python-jose
+passlib
+sqlalchemy
+fastapi
+uvicorn
+pillow
+numpy
+fastapi
+uvicorn
+pydantic[email]
+onnxruntime

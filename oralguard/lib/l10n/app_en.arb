@@ -1,0 +1,328 @@
+{
+
+
+  "cpos1": "Change Your Password",
+  "cpos2": "Enter the OTP and your new password",
+  "cpos3": "Create New Password",
+  "cpos4": "OTP Code",
+  "cpos5": "Enter 6-digit OTP",
+  "cpos6": "Please enter the OTP code",
+  "cpos7": "OTP code must be 6 digits",
+  "cpos8": "New Password",
+  "cpos9": "Enter new password",
+  "cpos10": "Please enter a new password",
+  "cpos11": "Password must be at least 6 characters",
+  "cpos12": "Confirm Password",
+  "cpos13": "Re-enter new password",
+  "cpos14": "Please confirm your password",
+  "cpos15": "Passwords do not match",
+  "cpos16": "RESET PASSWORD",
+  "cpos17": "Password has been reset successfully",
+  "cpos18": "OTP has expired",
+  "cpos19": "Invalid OTP",
+  "cpos20": "Password reset successful",
+  "cpos21": "Validation error occurred",
+  "cpos22": "Password reset failed",
+  "cpos23": "Value error, Password must be at least 6 characters long",
+  "cpos24": "Value error, Password must contain at least one letter",
+  "cpos25": "Value error, Password must contain at least one number",
+
+
+
+
+
+  "cps1": "Change Password",
+  "cps2": "Enter your email address and we'll send you instructions to change your password.",
+  "cps3": "Email Address",
+  "cps4": "Enter your registered email",
+  "cps5": "Please enter your email",
+  "cps6": "Please enter a valid email",
+  "cps7": "Send OTP",
+  "cps8": "Password reset instructions sent to your email",
+  "cps9": "Password reset failed",
+  "cps10": "Network error, please try again",
+  "cps11": "An OTP has been sent to your email",
+
+
+
+  "gs1": "Prediction: ",
+  "gs2": "History",
+  "gs3": "Refresh",
+  "gs4": "Loading your images...",
+  "gs5": "Error loading images",
+  "gs6": "Retry",
+  "gs7": "Logout",
+  "gs8": "No images uploaded yet",
+  "gs9": "Upload your first medical image to see results here",
+  "gs10": "Prediction",
+  "gs11": "Confidence",
+
+
+
+
+  "historyS1": "Analysis Result",
+  "historyS2": "Date: ",
+  "historyS3": "Medical History",
+  "historyS4": "Refresh History",
+  "historyS5": "Loading your medical history...",
+  "historyS6": "Error loading history",
+  "historyS7": "Retry",
+  "historyS8": "Logout",
+  "historyS9": "No medical history yet",
+  "historyS10": "Upload your first image to start building your medical history",
+  "historyS11": "Patient Information",
+  "historyS12": "Email: ",
+  "historyS13": "Age: ",
+  "historyS14": " years",
+
+
+
+  "homeS1": "Select Image Source",
+  "homeS2": "Camera",
+  "homeS3": "Gallery",
+  "homeS4": "Cancel",
+  "homeS5": "Welcome back",
+  "homeS6": "Profile",
+  "homeS7": "Logout",
+  "homeS8": "Tongue Cancer Detection",
+  "homeS9": "Upload an image for AI-powered analysis of your Tongue health condition",
+  "homeS10": "Uploading...",
+  "homeS11": "Upload Image",
+  "homeS12": "Quick Actions",
+  "homeS13": "History",
+  "homeS14": "See past results",
+  "homeS15": "Notifications",
+  "homeS16": "view all notifications",
+  "homeS17": "Health Tip",
+  "homeS18": "Get new tip",
+  "homeS19": "Important Discriminator",
+  "homeS20": "This app provides AI-assisted analysis for educational purposes. Always consult with healthcare professionals for proper medical diagnosis and treatment.",
+  "homeS21": "Language",
+
+
+
+
+  "homeSC1": "Select Image Source",
+  "homeSC2": "Camera",
+  "homeSC3": "Gallery",
+  "homeSC4": "Cancel",
+  "homeSC5": "Welcome back,",
+  "homeSC6": "User",
+  "homeSC7": "Scan Your Tongue Health",
+  "homeSC8": "Take a photo to get instant analysis of your Tongue health condition",
+  "homeSC9": "Uploading...",
+  "homeSC10": "Start Scan",
+  "homeSC11": "Your Health Overview",
+  "homeSC12": "Total Scans",
+  "homeSC13": "Health Score",
+  "homeSC14": "Recent Activity",
+  "homeSC15": "Daily Tip",
+  "homeSC16": "Brush your teeth for at least 2 minutes, twice a day. Use fluoride toothpaste and don't forget to clean your tongue!",
+
+
+
+
+
+
+
+  "ls1": "Tongue GUARD",
+  "ls2": "Tongue Cancer Detection",
+  "ls3": "Hello, Sign in!",
+  "ls4": "Email",
+  "ls5": "Enter your email",
+  "ls6": "Please enter your email",
+  "ls7": "Please enter a valid email",
+  "ls8": "Password",
+  "ls9": "Enter your password",
+  "ls10": "Please enter your password",
+  "ls11": "Forgot password?",
+  "ls12": "SIGN IN",
+  "ls13": "Don't have account?",
+  "ls14": "Sign up",
+  "ls15": "Language",
+  "ls16": "Email not registered",
+  "ls17": "User not found",
+  "ls18": "Email not verified",
+  "ls19": "Email not registered",
+  "ls20": "Wrong Email or Password",
+  "ls21": "Sign in successful",
+  
+
+
+
+
+
+  "mns1": "Home",
+  "mns2": "History",
+  "mns3": "Gallery",
+
+
+
+  "ns1": "Failed to load notifications",
+  "ns2": "Notifications",
+  "ns3": "No notifications yet.",
+
+
+
+  "otpvs1": "Email verified successfully!",
+  "otpvs2": "Invalid OTP",
+  "otpvs3": "Something went wrong",
+  "otpvs4": "Verify Your Email",
+  "otpvs5": "We've sent a verification code to",
+  "otpvs6": "Enter Verification Code",
+  "otpvs7": "OTP Code",
+  "otpvs8": "Enter 6-digit code",
+  "otpvs9": "Please enter the OTP code",
+  "otpvs10": "OTP code must be 6 digits",
+  "otpvs11": "VERIFY",
+  "otpvs12": "Resending...",
+  "otpvs13": "Resend OTP",
+  "otpvs14": "OTP verification failed",
+
+
+
+
+  "ps1": "Delete Account",
+  "ps2": "Are you sure you want to delete your account? This action cannot be undone.",
+  "ps3": "Cancel",
+  "ps4": "Delete",
+  "ps5": "Profile",
+  "ps6": "Email",
+  "ps7": "Phone",
+  "ps8": "Age",
+  "ps9": "Gender",
+  "ps10": "Change Password",
+  "ps11": "Delete Account",
+  "ps12": "User not found",
+  "ps13": "Account deleted successfully",
+  "ps14": "Failed to delete account",
+
+
+
+
+
+
+
+
+  "rpotps1": "Password reset successfully!",
+  "rpotps2": "Something went wrong",
+  "rpotps3": "Reset Your Password",
+  "rpotps4": "Enter the OTP and your new password",
+  "rpotps5": "Create New Password",
+  "rpotps6": "OTP Code",
+  "rpotps7": "Enter 6-digit OTP",
+  "rpotps8": "Please enter the OTP code",
+  "rpotps9": "OTP code must be 6 digits",
+  "rpotps10": "New Password",
+  "rpotps11": "Enter new password",
+  "rpotps12": "Please enter a new password",
+  "rpotps13": "Password must be at least 6 characters",
+  "rpotps14": "Confirm Password",
+  "rpotps15": "Re-enter new password",
+  "rpotps16": "Please confirm your password",
+  "rpotps17": "Passwords do not match",
+  "rpotps18": "RESET PASSWORD",
+  "rpotps19": "Password has been reset successfully",
+  "rpotps20": "OTP has expired",
+  "rpotps21": "Invalid OTP",
+  "rpotps22": "Password reset successful",
+  "rpotps23": "Validation error occurred",
+  "rpotps24": "Password reset failed",
+  "rpotps25": "Value error, Password must be at least 6 characters long",
+  "rpotps26": "Value error, Password must contain at least one letter",
+  "rpotps27": "Value error, Password must contain at least one number",
+
+
+
+
+
+
+  "rps1": "Reset Password",
+  "rps2": "Enter your email address and we'll send you instructions to reset your password.",
+  "rps3": "Email Address",
+  "rps4": "Enter your registered email",
+  "rps5": "Please enter your email",
+  "rps6": "Please enter a valid email",
+  "rps7": "SEND RESET LINK",
+  "rps8": "Password reset instructions sent to your email",
+  "rps9": "Password reset failed",
+  "rps10": "Network error, please try again",
+  "rps11": "An OTP has been sent to your email",
+
+
+
+
+
+
+  "signups1": "SENTRY HEALTH",
+  "signups2": "Create Your Account",
+  "signups3": "Email",
+  "signups4": "Enter your email",
+  "signups5": "Please enter your email",
+  "signups6": "Please enter a valid email",
+  "signups7": "Phone Number",
+  "signups8": "Enter your phone number",
+  "signups9": "Please enter your phone number",
+  "signups10": "Invalid phone number",
+  "signups11": "Age",
+  "signups12": "Age",
+  "signups13": "Please enter your age",
+  "signups14": "Age must be at least 6",
+  "signups15": "Gender",
+  "signups16": "Password",
+  "signups17": "Create a password",
+  "signups18": "Please enter a password",
+  "signups19": "Password must be at least 6 characters",
+  "signups20": "Confirm Password",
+  "signups21": "Confirm your password",
+  "signups22": "Please confirm your password",
+  "signups23": "Passwords do not match",
+  "signups24": "SIGN UP",
+  "signups25": "Already have an account?",
+  "signups26": "Sign In",
+  "signups27": "Account created successfully",
+  "signups28": "Sign up failed",
+  "signups29": "Email already registered and verified",
+  "signups30": "First Name",
+  "signups31": "Enter your first name",
+  "signups32": "First name is required",
+  "signups33": "First name must be at least 2 characters",
+  "signups34": "Last Name",
+  "signups35": "Enter your last name",
+  "signups36": "Last name is required",
+  "signups37": "Last name must be at least 2 characters",
+  "signups38": "I agree to the ",
+  "signups39": "Terms & Conditions",
+  "signups40": "Please agree to the Terms & Conditions before signing up.",
+
+  "tcs1": "Terms & Conditions",
+  "tcs2": "1. Acceptance of Terms\nBy downloading or using this app, you agree to comply with these Terms & Conditions. If you do not agree, you must not use the app.\n\n2. Purpose of the App\nThis app provides AI-powered analysis of tongue images to detect potential signs of cancer. It is designed for educational and informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment.\n\n3. Medical Disclaimer\nThe app does not replace consultation with a licensed healthcare professional. Results provided by the AI are for informational purposes only and may be inaccurate or incomplete. You should always consult a doctor or qualified medical professional regarding any health concerns.\n\n4. User Responsibilities\nUsers must provide clear, accurate images for analysis. Users are responsible for their own decisions based on the app’s information. Do not rely solely on the app for medical diagnosis or treatment.\n\n5. Data and Privacy\nThe app may collect and process images and related data for analysis. All data will be handled in accordance with the app’s Privacy Policy. Users must not upload images of others without their consent.\n\n6. Limitations of Liability\nThe developers, AI providers, and affiliates are not liable for any harm, loss, or injury resulting from the use of the app. The app is provided “as is” without warranties of any kind.\n\n7. Intellectual Property\nAll content, AI models, and technology in the app are the property of the developers and are protected by intellectual property laws. Users may not copy, distribute, or use any part of the app for commercial purposes without permission.\n\n8. Updates and Modifications\nThe app may update or change its features, AI models, and Terms & Conditions at any time. Users are encouraged to review the Terms regularly.\n\n9. Governing Law\nThese Terms & Conditions are governed by the laws of the country in which the app is operated.",
+
+
+
+
+
+
+
+  "splashs1": "Tongue GUARD",
+  "splashs2": "Tongue Cancer Detection",
+
+
+  "predictionNormal": "Normal",
+  "predictionSuspicious": "Suspicious",
+  "predictionNotTongue": "Not a tongue",
+  "daysAgoFormat": "{count} days ago",
+  "hoursAgoFormat": "{count} hours ago",
+  "minutesAgoFormat": "{count} minutes ago",
+  "dayAgo": "1 day ago",
+  "hourAgo": "1 hour ago",
+  "minuteAgo": "1 minute ago",
+  "justNow": "Just now",
+  "uploaded": "Uploaded",
+
+  "pred1": "This doesn't appear to be a tongue image. Please upload a clear photo of your tongue",
+  "pred2": "Suspicious findings detected. Please consult a healthcare professional",
+  "pred3": "No suspicious findings detected. Continue regular checkups",
+  "pred4": "Image uploaded. Analysis is being processed"
+
+}

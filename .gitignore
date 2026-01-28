@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# ML models & data
+*.pt
+*.pth
+*.h5
+*.ckpt
+data/
+datasets/
+
+# Flutter
+build/
+.dart_tool/
+
+# OS
+.DS_Store
+Thumbs.db
+
