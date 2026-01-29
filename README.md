@@ -13,7 +13,7 @@ The project includes model training, backend services, and an admin interface.
 - Git, Linux
 
 ## Project Structure
-- `ai_odels/` – Model training and evaluation
+- `ai_codes/` – Model training and evaluation
 - `oralguard/` – Mobile app for patients
 - `admin_panel_exe/` – Admin dashboard
 - `GP/` – Backend server

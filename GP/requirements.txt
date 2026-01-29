@@ -1,5 +1,5 @@
-bcrypt 
-passlib
+passlib[bcrypt]==1.7.4
+bcrypt<4.0
 python-multipart
 python-jose
 passlib
@@ -12,3 +12,5 @@ fastapi
 uvicorn
 pydantic[email]
 onnxruntime
+torch
+torchvision

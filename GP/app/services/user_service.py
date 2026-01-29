@@ -22,8 +22,8 @@ from PIL import Image as PILImage
 
 def send_reset_email(user_email: str, reset_token: int, db: Session) -> None:
     # Replace with your email and password
-    sender_email = "adelalhaj3@gmail.com"
-    sender_password = "mghijvglubrazpxh"
+    sender_email = "example@gmail.com"
+    sender_password = "examplePassword"
 
     # Verify the user exists in the database
     user = db.query(User).filter(User.email == user_email).first()

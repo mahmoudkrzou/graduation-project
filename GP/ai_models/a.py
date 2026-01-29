@@ -37,7 +37,7 @@ torch.onnx.export(
     do_constant_folding=True,
     input_names=['input'],
     output_names=['output'],
-    dynamic_axes={'input': {0: 'batch_size'}, 'output': {0: 'batch_size'}}  # allow variable batch size
+    dynamic_axes={'input': {0: 'batch_size'}, 'output': {0: 'batch_size'}}  
 )
 
-print(f"✅ MobileNetV2 model successfully converted to ONNX and saved at {onnx_model_path}")
+print(f"MobileNetV2 model successfully converted to ONNX and saved at {onnx_model_path}")

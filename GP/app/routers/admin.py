@@ -93,7 +93,7 @@ def get_all_users(
 ):
     query = db.query(User)
     
-    # إضافة إمكانية البحث
+    
     if search:
         query = query.filter(
             or_(
